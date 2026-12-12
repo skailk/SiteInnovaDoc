@@ -1,0 +1,86 @@
+body{margin:0}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:84px}
+footer a,.foot a{text-decoration:none}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(12px)}to{opacity:1;transform:none}}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-4%,3%) scale(1.08)}100%{transform:translate(3%,-2%) scale(1)}}
+@keyframes nudge{0%,100%{transform:translateX(-3px);opacity:.55}50%{transform:translateX(4px);opacity:1}}
+@keyframes glow{0%,70%,100%{border-color:#1C5A56;box-shadow:none;color:inherit}15%{border-color:#0E8C84;box-shadow:0 0 0 4px rgba(14,140,132,.25);color:#FFFFFF}}
+@keyframes float{0%,100%{transform:translateY(0);box-shadow:0 20px 40px -20px rgba(0,0,0,.5),0 0 0 0 rgba(14,140,132,.0)}50%{transform:translateY(-8px);box-shadow:0 28px 50px -20px rgba(0,0,0,.55),0 0 0 10px rgba(14,140,132,.18)}}
+@keyframes shine{from{background-position:200% 0}to{background-position:-200% 0}}
+.top{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);background:rgba(3,46,44,.92)!important}
+.top a:not(.btn){transition:color .2s}.top a:not(.btn):hover{color:#F4A261!important}
+.hero{position:relative;overflow:hidden;isolation:isolate}
+.pxw{position:absolute;inset:0;overflow:hidden;z-index:-2;pointer-events:none}
+.px{position:absolute;left:0;right:0;top:-14%;bottom:-14%}
+@supports (animation-timeline: view()){.px{animation:pxm linear both;animation-timeline:view();animation-range:cover 0% cover 100%}}
+@keyframes pxm{from{transform:translateY(-10%)}to{transform:translateY(10%)}}
+.band{position:relative;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:-25%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 72% 42%,rgba(14,140,132,.38),transparent 38%),radial-gradient(circle at 18% 85%,rgba(231,111,81,.16),transparent 35%),radial-gradient(circle at 90% 90%,rgba(244,162,97,.12),transparent 30%);animation:drift 16s ease-in-out infinite alternate}
+.hi{animation:up .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+.hl{background:linear-gradient(90deg,#F4A261,#E76F51,#F4A261);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent!important;animation:shine 6s linear infinite}
+.flow{animation:nudge 1.6s ease-in-out infinite}
+.pl{animation:glow 4s ease-in-out infinite;animation-delay:var(--d,0s)}
+.ccm{animation:float 5s ease-in-out infinite}
+.btn{transition:transform .2s,box-shadow .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px -10px rgba(231,111,81,.6);filter:brightness(1.06)}
+.lift{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,border-color .3s}
+.lift:hover{transform:translateY(-6px);box-shadow:0 22px 40px -18px rgba(3,46,44,.35);border-color:#0E8C84!important}
+.tabb{transition:transform .2s,box-shadow .2s}.tabb:hover{transform:translateY(-2px);box-shadow:0 10px 20px -12px rgba(3,46,44,.4)}
+.pop{animation:pop .5s cubic-bezier(.2,.7,.2,1) both}
+.logo{transition:transform .3s,background .3s}.logo:hover{transform:scale(1.05);background:#DCEFEC!important}
+input,textarea{transition:border-color .2s,box-shadow .2s}
+input:focus,textarea:focus{outline:none;border-color:#0E8C84!important;box-shadow:0 0 0 4px rgba(14,140,132,.18)}
+@supports (animation-timeline: view()){
+.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+}
+@media (prefers-reduced-motion: reduce){.px{animation:none!important}html{scroll-behavior:auto}*,*::before{animation:none!important;transition:none!important}}
+.ig{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}.ig:hover{transform:scale(1.04);box-shadow:0 18px 36px -18px rgba(3,46,44,.45)}
+
+/* ---- sito statico: elementi aggiunti ---- */
+.burger{display:none;width:44px;height:44px;border:1px solid #1C5A56;border-radius:12px;background:transparent;color:#FFFFFF;cursor:pointer;align-items:center;justify-content:center}
+.burger svg .x{display:none}.top.open .burger svg .x{display:block}.top.open .burger svg .m{display:none}
+.mappa{aspect-ratio:1/1;height:auto!important}
+.toggle-bubble.dx{transform:translateX(100%)}
+
+/* ---- tablet e telefono ---- */
+@media (max-width: 900px){
+  .top .hd{flex-wrap:nowrap!important;position:relative}
+  .top .nav{display:none!important;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0!important;background:#032E2C;padding:4px 24px 20px;border-bottom:1px solid #0E4643;box-shadow:0 24px 40px -20px rgba(0,0,0,.5)}
+  .top.open .nav{display:flex!important}
+  .top .nav a{padding:14px 0;font-size:17px!important;border-bottom:1px solid #0E4643}
+  .top .lang{display:none}
+  .burger{display:inline-flex}
+  .top .cta{padding:10px 16px!important;font-size:14px!important}
+}
+@media (max-width: 640px){
+  [style*="padding: 96px 24px"],[style*="padding: 88px 24px"]{padding-top:64px!important;padding-bottom:64px!important}
+  #cosa-facciamo{padding-top:64px!important}
+  #chi-siamo{padding-bottom:64px!important}
+  .hero > div[style*="88px 24px 96px"]{padding-top:48px!important;padding-bottom:64px!important;gap:40px!important}
+  .band > div{padding-top:80px!important;padding-bottom:80px!important}
+  /* schema in apertura: flusso dall'alto in basso */
+  .dia{flex-direction:column!important;gap:12px!important}
+  .dia .col{flex-direction:row!important;flex-wrap:wrap;justify-content:center}
+  .dia .col > div:first-child{width:100%;text-align:center}
+  .dia .arr{transform:rotate(90deg)}
+  .dia .ccm{width:100%!important;max-width:300px}
+  .dia .ccm .ccm-list{flex-direction:row!important;flex-wrap:wrap;gap:6px 14px!important}
+  .stats{grid-template-columns:1fr 1fr!important;gap:20px 16px!important}
+  .stats > div > div:first-child{font-size:28px!important}
+  .stats > div > div:last-child{font-size:13px!important}
+  .clogos{grid-template-columns:1fr 1fr!important}
+  .steps{grid-template-columns:1fr 1fr!important}
+  .steps button{padding:14px 16px!important}
+  .steps button span:last-child{font-size:17px!important}
+  .plogos{grid-template-columns:1fr 1fr!important}
+  .plogos > div{height:72px!important}
+  .sedi{grid-template-columns:1fr!important}
+  .prods{grid-template-columns:1fr 1fr!important;gap:12px!important}
+  .prods > div{padding:16px!important}
+  .prods > div span{font-size:17px!important}
+  .prods > div p{font-size:14px!important}
+  .foot > div{flex-direction:column}
+}
+@media (max-width: 380px){ .prods{grid-template-columns:1fr!important} }
