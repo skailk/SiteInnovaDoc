@@ -63,9 +63,10 @@ html:not(.js) form[data-modulo]{display:none!important}
 .g3,.g6{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 .g4{grid-template-columns:repeat(4,minmax(0,1fr))!important}
 .g5{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+h1,h2,h3,.cta-banda a,.btn{text-wrap:balance}
 .sedi > :last-child:nth-child(odd){grid-column:1/-1}
 @media (max-width: 1000px){ .g4{grid-template-columns:repeat(2,minmax(0,1fr))!important} }
-@media (min-width: 641px) and (max-width: 1000px){
+@media (min-width: 641px) and (max-width: 1180px){
   .g5{grid-template-columns:repeat(6,minmax(0,1fr))!important}
   .g5 > *{grid-column:span 2}
   .g5 > :nth-child(n+4){grid-column:span 3}
@@ -73,11 +74,9 @@ html:not(.js) form[data-modulo]{display:none!important}
 @media (max-width: 760px){ .g2,.g3{grid-template-columns:1fr!important} }
 @media (max-width: 640px){ .g6{grid-template-columns:repeat(2,minmax(0,1fr))!important} }
 @media (max-width: 560px){ .g4:not(.stats):not(.steps):not(.plogos){grid-template-columns:1fr!important} }
-@media (min-width: 1181px){
-  .hero-in{grid-template-columns:minmax(0,1fr) auto!important}
-  .dia{flex-wrap:nowrap!important}
-  .dia > *{flex-shrink:0}
-}
+.hero-in{grid-template-columns:minmax(0,1fr) auto!important}
+.dia{flex-wrap:nowrap!important}
+.dia > *{flex-shrink:0}
 @media (max-width: 1180px){
   .hero-in{grid-template-columns:1fr!important;gap:48px!important}
   .hero-in .dia{justify-content:flex-start!important}
@@ -113,7 +112,8 @@ html:not(.js) form[data-modulo]{display:none!important}
   .hero-in{padding-top:48px!important;padding-bottom:64px!important;gap:40px!important}
   .band > div{padding-top:80px!important;padding-bottom:80px!important}
   /* schema in apertura: flusso dall'alto in basso */
-  .dia{flex-direction:column!important;gap:12px!important}
+  .dia{flex-direction:column!important;flex-wrap:wrap!important;gap:12px!important}
+  .num{font-size:24px!important}
   .dia .col{flex-direction:row!important;flex-wrap:wrap;justify-content:center}
   .dia .col > div:first-child{width:100%;text-align:center}
   .dia .arr{transform:rotate(90deg)}
