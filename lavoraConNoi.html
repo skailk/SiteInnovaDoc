@@ -8,37 +8,40 @@
 <meta name="theme-color" content="#032E2C">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=3">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css?v=1">
+<link rel="stylesheet" href="css/site.css?v=4">
 </head>
 <body>
+<a class="skip" href="#contenuto">Vai al contenuto</a>
 <div style="font-family: Inter, system-ui, sans-serif; color: #0B2523; background: #F5F8F7; width: 100%; container-type: inline-size;">
 
 <header class="top" style="background: #032E2C; border-bottom: 1px solid #0E4643;">
 <div class="hd" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
 <a href="index.html" aria-label="innov@-doc, torna alla home" style="display: flex; align-items: center;"><img src="img/logoBianco.png" alt="innov@-doc" style="height: 34px; width: auto; display: block;"></a>
-<nav class="nav" id="menu" aria-label="Menu principale" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px;">
+<nav class="nav" id="menu" aria-label="Menu principale" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 16px;">
 <a href="index.html#cosa-facciamo" style="color: #D8ECE9; text-decoration: none;">Servizi</a>
 <a href="index.html#come-funziona" style="color: #D8ECE9; text-decoration: none;">Metodo</a>
 <a href="index.html#settori" style="color: #D8ECE9; text-decoration: none;">Settori</a>
 <a href="index.html#soluzioni" style="color: #D8ECE9; text-decoration: none;">Software</a>
 <a href="index.html#clienti" style="color: #D8ECE9; text-decoration: none;">Clienti</a>
 <a href="index.html#chi-siamo" style="color: #D8ECE9; text-decoration: none;">Chi siamo</a>
+<a class="solo-mobile" href="lavoraConNoi.html" aria-current="page" style="color: #D8ECE9; text-decoration: none;">Lavora con noi</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 16px;">
-<span class="lang" style="color: #A9D3CE; font-size: 14px;">IT · EN · ES</span>
-<a class="btn cta" href="index.html#contatti" style="background: #E76F51; color: #032E2C; font-weight: 600; font-size: 15px; padding: 12px 20px; white-space: nowrap; border-radius: 999px; text-decoration: none;">Contattaci</a><button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="m" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button>
+<a class="lang" href="lavoraConNoi.html" aria-current="page" style="color: #D8ECE9; font-size: 16px; text-decoration: none; white-space: nowrap;">Lavora con noi</a>
+<a class="btn cta" href="index.html#contatti" style="background: #E76F51; color: #032E2C; font-weight: 600; font-size: 16px; padding: 12px 20px; white-space: nowrap; border-radius: 999px; text-decoration: none;">Contattateci</a><button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="m" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button>
 </div>
 </div>
 </header>
+<main id="contenuto">
 
 <section class="hero" style="background: #032E2C; color: #FFFFFF;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 88px; display: flex; flex-direction: column; gap: 20px;">
 <p class="hi" style="--d:0s; margin: 0; color: #F4A261; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;">Lavora con noi</p>
 <h1 class="hi" style="--d:.1s; margin: 0; font-family: Sora, Inter, sans-serif; font-size: clamp(34px, 3.8cqw, 52px); line-height: 1.08; font-weight: 700; letter-spacing: -0.02em; max-width: 860px;">Entrate nel team delle <span class="hl" style="color: #F4A261;">persone dietro i documenti.</span></h1>
-<p class="hi" style="--d:.25s; margin: 0; color: #BEDDD9; font-size: 19px; line-height: 1.55; max-width: 720px;">Cerchiamo professionisti che vogliano progettare e governare i processi documentali delle più grandi organizzazioni italiane, con formazione continua e certificazioni sulle principali piattaforme CCM.</p>
+<p class="hi" style="--d:.25s; margin: 0; color: #BEDDD9; font-size: 18px; line-height: 1.55; max-width: 720px;">Cerchiamo professionisti che vogliano progettare e governare i processi documentali delle più grandi organizzazioni italiane, con formazione continua e certificazioni sulle principali piattaforme CCM.</p>
 <div class="hi" style="--d:.4s; display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px;">
 <a class="btn" href="#posizioni" style="background: #E76F51; color: #032E2C; font-weight: 600; font-size: 16px; padding: 14px 24px; border-radius: 999px; text-decoration: none;">Posizioni aperte</a>
 <a class="btn" href="#candidatura" style="border: 1px solid #3E8C86; color: #FFFFFF; font-weight: 500; font-size: 16px; padding: 14px 24px; border-radius: 999px; text-decoration: none;">Candidatura spontanea</a>
@@ -48,14 +51,14 @@
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 36px;">
 <div class="rv" style="display: flex; flex-direction: column; gap: 12px; max-width: 760px;">
-<p style="margin: 0; color: #A8452A; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;">Perché innov@-doc</p>
+<p style="margin: 0; color: #026563; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;">Perché innov@-doc</p>
 <h2 style="margin: 0; font-family: Sora, sans-serif; font-size: clamp(30px, 3.4cqw, 44px); line-height: 1.15; letter-spacing: -0.01em;">Crescere dove si gestiscono milioni di documenti al giorno</h2>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 16px;">
-<div class="lift rv" style="background: #FFFFFF; border: 1px solid #DDE8E6; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px;"><div style="width: 48px; height: 48px; border-radius: 14px; background: #DCEFEC; display: flex; align-items: center; justify-content: center;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#026563" stroke-width="2" aria-hidden="true"><path d="M4 19V6l8-3 8 3v13"/><path d="M9 21v-6h6v6"/></svg></div><h3 style="margin: 0; font-family: Sora, sans-serif; font-size: 20px;">Progetti di primo piano</h3><p style="margin: 0; color: #445855; font-size: 16px; line-height: 1.6;">Lavorerete su processi documentali di grandi gruppi dell’energia, del credito e delle assicurazioni, su volumi che pochi in Italia gestiscono.</p></div>
-<div class="lift rv" style="background: #FFFFFF; border: 1px solid #DDE8E6; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px;"><div style="width: 48px; height: 48px; border-radius: 14px; background: #DCEFEC; display: flex; align-items: center; justify-content: center;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#026563" stroke-width="2" aria-hidden="true"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8z"/></svg></div><h3 style="margin: 0; font-family: Sora, sans-serif; font-size: 20px;">Formazione e certificazioni</h3><p style="margin: 0; color: #445855; font-size: 16px; line-height: 1.6;">Investiamo ogni anno nella formazione e nella certificazione del personale sulle principali piattaforme CCM.</p></div>
-<div class="lift rv" style="background: #FFFFFF; border: 1px solid #DDE8E6; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px;"><div style="width: 48px; height: 48px; border-radius: 14px; background: #DCEFEC; display: flex; align-items: center; justify-content: center;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#026563" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 15c3 0 6 1.5 6 4"/></svg></div><h3 style="margin: 0; font-family: Sora, sans-serif; font-size: 20px;">Un team che cresce insieme</h3><p style="margin: 0; color: #445855; font-size: 16px; line-height: 1.6;">Le persone dietro i documenti: competenze tecniche, collaborazione e un clima di lavoro sereno.</p></div>
-<div class="lift rv" style="background: #FFFFFF; border: 1px solid #DDE8E6; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px;"><div style="width: 48px; height: 48px; border-radius: 14px; background: #DCEFEC; display: flex; align-items: center; justify-content: center;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#026563" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3 style="margin: 0; font-family: Sora, sans-serif; font-size: 20px;">Tre sedi in Italia</h3><p style="margin: 0; color: #445855; font-size: 16px; line-height: 1.6;">Napoli, Catania e Vigevano. [Modalità di lavoro ibrido o da remoto, se prevista]</p></div>
+<div class="lift rv" style="background: #FFFFFF; border: 1px solid #DDE8E6; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 12px;"><div style="width: 48px; height: 48px; border-radius: 16px; background: #DCEFEC; display: flex; align-items: center; justify-content: center;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#026563" stroke-width="2" aria-hidden="true"><path d="M4 19V6l8-3 8 3v13"/><path d="M9 21v-6h6v6"/></svg></div><h3 style="margin: 0; font-family: Sora, sans-serif; font-size: 22px;">Progetti di primo piano</h3><p style="margin: 0; color: #445855; font-size: 16px; line-height: 1.6;">Lavorerete su processi documentali di grandi gruppi dell’energia, del credito e delle assicurazioni, su volumi che pochi in Italia gestiscono.</p></div>
+<div class="lift rv" style="background: #FFFFFF; border: 1px solid #DDE8E6; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 12px;"><div style="width: 48px; height: 48px; border-radius: 16px; background: #DCEFEC; display: flex; align-items: center; justify-content: center;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#026563" stroke-width="2" aria-hidden="true"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8z"/></svg></div><h3 style="margin: 0; font-family: Sora, sans-serif; font-size: 22px;">Formazione e certificazioni</h3><p style="margin: 0; color: #445855; font-size: 16px; line-height: 1.6;">Investiamo ogni anno nella formazione e nella certificazione del personale sulle principali piattaforme CCM.</p></div>
+<div class="lift rv" style="background: #FFFFFF; border: 1px solid #DDE8E6; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 12px;"><div style="width: 48px; height: 48px; border-radius: 16px; background: #DCEFEC; display: flex; align-items: center; justify-content: center;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#026563" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 15c3 0 6 1.5 6 4"/></svg></div><h3 style="margin: 0; font-family: Sora, sans-serif; font-size: 22px;">Un team che cresce insieme</h3><p style="margin: 0; color: #445855; font-size: 16px; line-height: 1.6;">Le persone dietro i documenti: competenze tecniche, collaborazione e un clima di lavoro sereno.</p></div>
+<div class="lift rv" style="background: #FFFFFF; border: 1px solid #DDE8E6; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 12px;"><div style="width: 48px; height: 48px; border-radius: 16px; background: #DCEFEC; display: flex; align-items: center; justify-content: center;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#026563" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3 style="margin: 0; font-family: Sora, sans-serif; font-size: 22px;">Tre sedi in Italia</h3><p style="margin: 0; color: #445855; font-size: 16px; line-height: 1.6;">Napoli, Catania e Vigevano. [Modalità di lavoro ibrido o da remoto, se prevista]</p></div>
 </div>
 </section>
 
@@ -66,27 +69,27 @@
 <h2 style="margin: 0; font-family: Sora, sans-serif; font-size: clamp(30px, 3.4cqw, 44px); line-height: 1.15; letter-spacing: -0.01em;">Le competenze che cerchiamo</h2>
 <p style="margin: 0; color: #BEDDD9; font-size: 18px; line-height: 1.6;">Profili tecnici e di processo, junior e senior, da inserire nei nostri team di progetto, consulenza e operation.</p>
 </div>
-<div class="rv" style="display: flex; flex-wrap: wrap; gap: 10px;"><span style="background: #0A403D; border: 1px solid #1C5A56; border-radius: 999px; padding: 10px 18px; font-size: 15px;">Architetti di soluzione</span><span style="background: #0A403D; border: 1px solid #1C5A56; border-radius: 999px; padding: 10px 18px; font-size: 15px;">Analisti funzionali e di processo</span><span style="background: #0A403D; border: 1px solid #1C5A56; border-radius: 999px; padding: 10px 18px; font-size: 15px;">Project manager</span><span style="background: #0A403D; border: 1px solid #1C5A56; border-radius: 999px; padding: 10px 18px; font-size: 15px;">Business analyst</span><span style="background: #0A403D; border: 1px solid #1C5A56; border-radius: 999px; padding: 10px 18px; font-size: 15px;">Sviluppatori</span><span style="background: #0A403D; border: 1px solid #1C5A56; border-radius: 999px; padding: 10px 18px; font-size: 15px;">Designer</span></div>
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 10px;"><span style="background: #0A403D; border: 1px solid #1C5A56; border-radius: 999px; padding: 10px 18px; font-size: 16px;">Architetti di soluzione</span><span style="background: #0A403D; border: 1px solid #1C5A56; border-radius: 999px; padding: 10px 18px; font-size: 16px;">Analisti funzionali e di processo</span><span style="background: #0A403D; border: 1px solid #1C5A56; border-radius: 999px; padding: 10px 18px; font-size: 16px;">Project manager</span><span style="background: #0A403D; border: 1px solid #1C5A56; border-radius: 999px; padding: 10px 18px; font-size: 16px;">Business analyst</span><span style="background: #0A403D; border: 1px solid #1C5A56; border-radius: 999px; padding: 10px 18px; font-size: 16px;">Sviluppatori</span><span style="background: #0A403D; border: 1px solid #1C5A56; border-radius: 999px; padding: 10px 18px; font-size: 16px;">Designer</span></div>
 </div>
 </section>
 
 <section id="posizioni" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 28px;">
 <div class="rv" style="display: flex; flex-direction: column; gap: 12px; max-width: 760px;">
-<p style="margin: 0; color: #A8452A; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;">Posizioni aperte</p>
+<p style="margin: 0; color: #026563; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;">Posizioni aperte</p>
 <h2 style="margin: 0; font-family: Sora, sans-serif; font-size: clamp(30px, 3.4cqw, 44px); line-height: 1.15; letter-spacing: -0.01em;">Opportunità attuali</h2>
 </div>
 <div style="display: flex; flex-direction: column; gap: 12px;">
 <div class="lift rv" style="background: #FFFFFF; border: 1px solid #DDE8E6; border-radius: 16px; padding: 24px 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
-<div style="display: flex; flex-direction: column; gap: 6px;"><div style="font-family: Sora, sans-serif; font-weight: 700; font-size: 19px;">[Titolo della posizione 1]</div><div style="font-size: 14px; color: #50625F;">[Sede] · [Modalità] · [Livello di esperienza]</div></div>
-<a class="btn" href="#candidatura" style="border: 1px solid #026563; color: #026563; font-weight: 600; font-size: 15px; padding: 10px 20px; border-radius: 999px; text-decoration: none;">Candidati</a>
+<div style="display: flex; flex-direction: column; gap: 6px;"><div style="font-family: Sora, sans-serif; font-weight: 700; font-size: 18px;">[Titolo della posizione 1]</div><div style="font-size: 14px; color: #50625F;">[Sede] · [Modalità] · [Livello di esperienza]</div></div>
+<a class="btn" href="#candidatura" style="border: 1px solid #026563; color: #026563; font-weight: 600; font-size: 16px; padding: 10px 20px; border-radius: 999px; text-decoration: none;">Candidatevi</a>
 </div>
 <div class="lift rv" style="background: #FFFFFF; border: 1px solid #DDE8E6; border-radius: 16px; padding: 24px 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
-<div style="display: flex; flex-direction: column; gap: 6px;"><div style="font-family: Sora, sans-serif; font-weight: 700; font-size: 19px;">[Titolo della posizione 2]</div><div style="font-size: 14px; color: #50625F;">[Sede] · [Modalità] · [Livello di esperienza]</div></div>
-<a class="btn" href="#candidatura" style="border: 1px solid #026563; color: #026563; font-weight: 600; font-size: 15px; padding: 10px 20px; border-radius: 999px; text-decoration: none;">Candidati</a>
+<div style="display: flex; flex-direction: column; gap: 6px;"><div style="font-family: Sora, sans-serif; font-weight: 700; font-size: 18px;">[Titolo della posizione 2]</div><div style="font-size: 14px; color: #50625F;">[Sede] · [Modalità] · [Livello di esperienza]</div></div>
+<a class="btn" href="#candidatura" style="border: 1px solid #026563; color: #026563; font-weight: 600; font-size: 16px; padding: 10px 20px; border-radius: 999px; text-decoration: none;">Candidatevi</a>
 </div>
 <div class="lift rv" style="background: #FFFFFF; border: 1px solid #DDE8E6; border-radius: 16px; padding: 24px 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
-<div style="display: flex; flex-direction: column; gap: 6px;"><div style="font-family: Sora, sans-serif; font-weight: 700; font-size: 19px;">[Titolo della posizione 3]</div><div style="font-size: 14px; color: #50625F;">[Sede] · [Modalità] · [Livello di esperienza]</div></div>
-<a class="btn" href="#candidatura" style="border: 1px solid #026563; color: #026563; font-weight: 600; font-size: 15px; padding: 10px 20px; border-radius: 999px; text-decoration: none;">Candidati</a>
+<div style="display: flex; flex-direction: column; gap: 6px;"><div style="font-family: Sora, sans-serif; font-weight: 700; font-size: 18px;">[Titolo della posizione 3]</div><div style="font-size: 14px; color: #50625F;">[Sede] · [Modalità] · [Livello di esperienza]</div></div>
+<a class="btn" href="#candidatura" style="border: 1px solid #026563; color: #026563; font-weight: 600; font-size: 16px; padding: 10px 20px; border-radius: 999px; text-decoration: none;">Candidatevi</a>
 </div>
 </div>
 </section>
@@ -94,38 +97,39 @@
 <section id="candidatura" style="background: #E8F2F0;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 48px; align-items: start;">
 <div class="rv" style="display: flex; flex-direction: column; gap: 16px;">
-<p style="margin: 0; color: #A8452A; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;">Candidatura spontanea</p>
+<p style="margin: 0; color: #026563; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;">Candidatura spontanea</p>
 <h2 style="margin: 0; font-family: Sora, sans-serif; font-size: clamp(30px, 3.4cqw, 44px); line-height: 1.15; letter-spacing: -0.01em;">Non trovate la posizione giusta?</h2>
 <p style="margin: 0; color: #445855; font-size: 18px; line-height: 1.6;">Inviateci il vostro curriculum: valutiamo ogni candidatura e vi ricontattiamo quando si apre un’opportunità in linea con il vostro profilo.</p>
-<p style="margin: 0; color: #445855; font-size: 15px; line-height: 1.6;">Consulta la nostra <a href="#" style="color: #026563; font-weight: 600;">policy sulla parità di genere</a> e il <a href="#" style="color: #026563; font-weight: 600;">codice etico</a>.</p>
+<p style="margin: 0; color: #445855; font-size: 16px; line-height: 1.6;">Lavoriamo secondo la nostra policy sulla parità di genere e il codice etico [collegare i documenti quando saranno pubblicati].</p>
 </div>
-<form class="rv" aria-label="Candidatura spontanea" style="background: #FFFFFF; border-radius: 20px; padding: clamp(20px, 4cqw, 32px); display: flex; flex-direction: column; gap: 16px; box-shadow: 0 20px 40px -24px rgba(3,46,44,.35);">
+<form class="rv" data-modulo method="post" enctype="multipart/form-data" aria-label="Candidatura spontanea" style="background: #FFFFFF; border-radius: 16px; padding: clamp(20px, 4cqw, 32px); display: flex; flex-direction: column; gap: 16px; box-shadow: 0 20px 40px -24px rgba(3,46,44,.35);">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500;">Nome e cognome<input type="text" style="font: inherit; font-weight: 400; font-size: 15px; padding: 12px 14px; border: 1px solid #CBDDDA; border-radius: 10px; background: #FFFFFF; color: #0B2523;"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500;">Email<input type="email" style="font: inherit; font-weight: 400; font-size: 15px; padding: 12px 14px; border: 1px solid #CBDDDA; border-radius: 10px; background: #FFFFFF; color: #0B2523;"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500;">Nome e cognome<input type="text" name="nome" autocomplete="name" required style="font: inherit; font-weight: 400; font-size: 16px; padding: 12px 14px; border: 1px solid #CBDDDA; border-radius: 8px; background: #FFFFFF; color: #0B2523;"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500;">Email<input type="email" name="email" autocomplete="email" required style="font: inherit; font-weight: 400; font-size: 16px; padding: 12px 14px; border: 1px solid #CBDDDA; border-radius: 8px; background: #FFFFFF; color: #0B2523;"></label>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500;">Profilo<select style="font: inherit; font-weight: 400; font-size: 15px; padding: 12px 14px; border: 1px solid #CBDDDA; border-radius: 10px; background: #FFFFFF; color: #0B2523;"><option>Seleziona un profilo</option><option>Architetti di soluzione</option><option>Analisti funzionali e di processo</option><option>Project manager</option><option>Business analyst</option><option>Sviluppatori</option><option>Designer</option><option>Altro</option></select></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500;">Sede preferita<select style="font: inherit; font-weight: 400; font-size: 15px; padding: 12px 14px; border: 1px solid #CBDDDA; border-radius: 10px; background: #FFFFFF; color: #0B2523;"><option>Napoli</option><option>Catania</option><option>Vigevano</option><option>Indifferente</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500;">Profilo<select name="profilo" required style="font: inherit; font-weight: 400; font-size: 16px; padding: 12px 14px; border: 1px solid #CBDDDA; border-radius: 8px; background: #FFFFFF; color: #0B2523;"><option value="">Selezionate un profilo</option><option>Architetti di soluzione</option><option>Analisti funzionali e di processo</option><option>Project manager</option><option>Business analyst</option><option>Sviluppatori</option><option>Designer</option><option>Altro</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500;">Sede preferita<select name="sede" style="font: inherit; font-weight: 400; font-size: 16px; padding: 12px 14px; border: 1px solid #CBDDDA; border-radius: 8px; background: #FFFFFF; color: #0B2523;"><option>Napoli</option><option>Catania</option><option>Vigevano</option><option>Indifferente</option></select></label>
 </div>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500;">Curriculum (PDF)<input type="file" accept=".pdf" style="font: inherit; font-weight: 400; font-size: 15px; padding: 12px 14px; border: 1px solid #CBDDDA; border-radius: 10px; background: #FFFFFF; color: #0B2523; padding: 10px;"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500;">Presentazione<textarea rows="3" style="font: inherit; font-weight: 400; font-size: 15px; padding: 12px 14px; border: 1px solid #CBDDDA; border-radius: 10px; background: #FFFFFF; color: #0B2523; resize: vertical;"></textarea></label>
-<button class="btn" type="button" style="background: #E76F51; color: #032E2C; border: 0; font: inherit; font-weight: 600; font-size: 16px; padding: 16px; border-radius: 999px; cursor: pointer;">Invia la candidatura</button>
-<p style="margin: 0; font-size: 12px; color: #50625F;">Inviando accetti l’informativa privacy per i candidati.</p>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500;">Curriculum (PDF)<input type="file" name="cv" accept=".pdf" required style="font: inherit; font-weight: 400; font-size: 16px; padding: 12px 14px; border: 1px solid #CBDDDA; border-radius: 8px; background: #FFFFFF; color: #0B2523; padding: 10px;"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500;">Lettera di presentazione (facoltativa)<textarea name="presentazione" rows="3" style="font: inherit; font-weight: 400; font-size: 16px; padding: 12px 14px; border: 1px solid #CBDDDA; border-radius: 8px; background: #FFFFFF; color: #0B2523; resize: vertical;"></textarea></label>
+<label class="consenso"><input type="checkbox" name="privacy" required> <span>Ho letto l’<a href="privacy.html">informativa privacy per i candidati</a> e acconsento al trattamento dei miei dati, curriculum compreso, per la selezione.</span></label>
+<button class="btn" type="submit" style="background: #E76F51; color: #032E2C; border: 0; font: inherit; font-weight: 600; font-size: 16px; padding: 16px; border-radius: 999px; cursor: pointer;">Invia la candidatura</button>
+<p class="form-stato" role="status" tabindex="-1" hidden></p>
 </form>
 </div>
 </section>
 
-<section style="background: #032E2C; color: #FFFFFF;">
+</main>
+<footer style="background: #032E2C; color: #FFFFFF;">
 <div class="foot" style="border-top: 1px solid #0E4643;">
-<div style="max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #8EC2BC;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #8EC2BC;">
 <span style="display: flex; align-items: center; gap: 16px;"><img src="img/logoBianco.png" alt="innov@-doc" style="height: 22px; width: auto; opacity: .85;"><span>© innov@-doc S.r.l. · P.IVA 03626930964</span></span>
 <span style="display: flex; gap: 16px;"><a href="lavoraConNoi.html" style="color: inherit;">Lavora con noi</a><a href="social.html" style="color: inherit;">Social</a></span><span><a href="https://www.linkedin.com/company/innova-doc/" style="color: inherit;">LinkedIn</a> · <a href="https://www.instagram.com/innovadoc/" style="color: inherit;">Instagram</a> · <a href="https://www.youtube.com/channel/UCrjL9crLV972v-K-nbLBU-w" style="color: inherit;">YouTube</a> · <a href="https://www.facebook.com/innovadocument/" style="color: inherit;">Facebook</a> · <a href="https://twitter.com/innova_doc/" style="color: inherit;">X</a></span>
 </div>
 </div>
-
-</section>
+</footer>
 </div>
-<script src="js/site.js?v=2"></script>
+<script src="js/site.js?v=3"></script>
 </body>
 </html>
