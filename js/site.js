@@ -3,16 +3,16 @@ const SECTORS = [{"name": "Banche", "problem": "Estratti conto, rendicontazioni 
 const TAB_ON = "text-align: left; padding: 18px 20px; border-radius: 14px; border: 2px solid #026563; background: #026563; color: #FFFFFF; cursor: pointer; font-family: inherit;", TAB_OFF = "text-align: left; padding: 18px 20px; border-radius: 14px; border: 2px solid #CBDDDA; background: #FFFFFF; color: #0B2523; cursor: pointer; font-family: inherit;", PILL_ON = "padding: 12px 22px; border-radius: 999px; border: 0; background: #026563; color: #FFFFFF; font: inherit; font-weight: 600; font-size: 15px; cursor: pointer;", PILL_OFF = "padding: 12px 22px; border-radius: 999px; border: 1px solid #CBDDDA; background: #FFFFFF; color: #026563; font: inherit; font-weight: 600; font-size: 15px; cursor: pointer;";
 
 // menu su telefono
-const top = document.querySelector('.top');
+const topBar = document.querySelector('.top');
 const burger = document.querySelector('.burger');
-if (top && burger) {
+if (topBar && burger) {
   burger.addEventListener('click', () => {
-    const open = top.classList.toggle('open');
+    const open = topBar.classList.toggle('open');
     burger.setAttribute('aria-expanded', open);
     burger.setAttribute('aria-label', open ? 'Chiudi il menu' : 'Apri il menu');
   });
   document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => {
-    top.classList.remove('open'); burger.setAttribute('aria-expanded', 'false');
+    topBar.classList.remove('open'); burger.setAttribute('aria-expanded', 'false');
   }));
 }
 
