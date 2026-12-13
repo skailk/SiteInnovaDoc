@@ -74,6 +74,7 @@ html:not(.js) form[data-modulo]{display:none!important}
 @media (max-width: 640px){ .g6{grid-template-columns:repeat(2,minmax(0,1fr))!important} }
 @media (max-width: 560px){ .g4:not(.stats):not(.steps):not(.plogos){grid-template-columns:1fr!important} }
 @media (min-width: 1181px){
+  .hero-in{grid-template-columns:minmax(0,1fr) auto!important}
   .dia{flex-wrap:nowrap!important}
   .dia > *{flex-shrink:0}
 }
